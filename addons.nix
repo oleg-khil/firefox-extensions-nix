@@ -427,9 +427,9 @@
   };
   "sidebery" = buildFirefoxXpiAddon {
     "pname" = "sidebery";
-    "version" = "5.6.1";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/4903712/sidebery-5.6.1.xpi";
-    "sha256" = "e8a0a4b556ab7dd536897c1816af9d0918030223068ea6683a04376103a6caf2";
+    "version" = "5.7.0";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5326602/sidebery-5.7.0.xpi";
+    "sha256" = "a06f234d80eb7fde584b148ae084f8aea84f1655d46cbba34271c13f10f44fa5";
     "addonId" = "{3c078156-979c-498b-8990-85f7987dd929}";
     "meta" = {
       "homepage" = "https://github.com/mbnuqw/sidebery";
@@ -439,6 +439,7 @@
       "mozPermissions" = [
         "activeTab"
         "tabs"
+        "publicSuffix"
         "contextualIdentities"
         "cookies"
         "storage"
