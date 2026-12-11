@@ -283,9 +283,9 @@
   };
   "foxyproxy-standard" = buildFirefoxXpiAddon {
     "pname" = "foxyproxy-standard";
-    "version" = "9.9";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/5198108/foxyproxy_standard-9.9.xpi";
-    "sha256" = "ba069f14843f33b3a36e4149dd63e3d05cea5362d108d69a0743975180471302";
+    "version" = "9.10";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5384785/foxyproxy_standard-9.10.xpi";
+    "sha256" = "be3822abe7f201dfe7243b4265a2fea13205f5b6b9d56e9b1cb2b2d4e463cb5c";
     "addonId" = "foxyproxy@eric.h.jung";
     "meta" = {
       "homepage" = "https://getfoxyproxy.org/";
