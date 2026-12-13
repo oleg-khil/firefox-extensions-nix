@@ -387,9 +387,9 @@
   };
   "refined-github-" = buildFirefoxXpiAddon {
     "pname" = "refined-github-";
-    "version" = "26.11.6";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/5216077/refined_github-26.11.6.xpi";
-    "sha256" = "877286e8034e868ba79b325195dbd7ddea9726dcb326568f1c656d057ae83fff";
+    "version" = "26.12.12";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5392743/refined_github-26.12.12.xpi";
+    "sha256" = "3890808f28b1cef2dfe1c0f90434a4bdd0f97b4dd0023fb6b42b2689a4dcd2d5";
     "addonId" = "{a4c4eda4-fb84-4a84-b4a1-f7c1cbf2a1ad}";
     "meta" = {
       "homepage" = "https://github.com/refined-github/refined-github";
