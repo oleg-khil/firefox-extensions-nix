@@ -2,9 +2,9 @@
 {
   "augmented-steam" = buildFirefoxXpiAddon {
     "pname" = "augmented-steam";
-    "version" = "6.0.0";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/5429417/augmented_steam-6.0.0.xpi";
-    "sha256" = "bb4c9642f36b1f495b0e96c86ec88ee655b8d0562a0590077f38d204f6848257";
+    "version" = "6.0.1";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5439656/augmented_steam-6.0.1.xpi";
+    "sha256" = "ad0a469461786b3b3c0c8b9615cdd5d44dc637aae5b9665ac4fb3017983e9223";
     "addonId" = "{1be309c5-3e4f-4b99-927d-bb500eb4fa88}";
     "meta" = {
       "homepage" = "https://augmentedsteam.com/";
@@ -519,9 +519,9 @@
   };
   "ublock-origin" = buildFirefoxXpiAddon {
     "pname" = "ublock-origin";
-    "version" = "1.77.4";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi";
-    "sha256" = "5ffd52b863d5a02a639423e90252f7a7f8866c5599e360970f4d1f69dfc4b74a";
+    "version" = "1.78.0";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5440433/ublock_origin-1.78.0.xpi";
+    "sha256" = "47351e2b1a14e7843153a2b8a7dc16d58b9152348abbf81562b631c818d06c2d";
     "addonId" = "uBlock0@raymondhill.net";
     "meta" = {
       "homepage" = "https://github.com/gorhill/uBlock#ublock-origin";
