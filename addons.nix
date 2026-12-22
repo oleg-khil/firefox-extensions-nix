@@ -2,9 +2,9 @@
 {
   "augmented-steam" = buildFirefoxXpiAddon {
     "pname" = "augmented-steam";
-    "version" = "6.0.1";
-    "url" = "https://addons.mozilla.org/firefox/downloads/file/5439656/augmented_steam-6.0.1.xpi";
-    "sha256" = "ad0a469461786b3b3c0c8b9615cdd5d44dc637aae5b9665ac4fb3017983e9223";
+    "version" = "6.0.2";
+    "url" = "https://addons.mozilla.org/firefox/downloads/file/5445550/augmented_steam-6.0.2.xpi";
+    "sha256" = "91be96cd7124b0cb02b8a6c588ea270902db8cc38913caaf4cdc24953db65842";
     "addonId" = "{1be309c5-3e4f-4b99-927d-bb500eb4fa88}";
     "meta" = {
       "homepage" = "https://augmentedsteam.com/";
